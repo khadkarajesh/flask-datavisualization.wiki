@@ -36,7 +36,7 @@ Methods of Communication
 
 Please let me know if any help needed. 
 
-**Note**: I am a bit lazy on HTML, CSS things bear with me :smile:. 
+**Note**: I am a bad on HTML, CSS things bear with me :smile:. 
 
 
 
