@@ -23,11 +23,20 @@
 6. UI elements
   - Use library like: flask-menu etc
 
+
 Methods of Communication
 - Zoom
 - Every Saturday 3-5 PM UTC +5:45
 - If you stuck somewhere, you can drop message, i will reply on my time
 
 **You will share requirements about your projects to be build. **
+
+
+***
+
+Please let me know if any help needed. 
+
+**Note**: I am a bit lazy on HTML, CSS things bear with me :smile:. 
+
 
 
